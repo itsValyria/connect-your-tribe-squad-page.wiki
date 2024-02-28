@@ -1,4 +1,4 @@
-# 📅 12-02-2023 | Team Canvas
+# 📅 12-02-2024 | Team Canvas
 
 Vandaag zijn we ingedeeld in groepjes. Ik zit in een groepje met Jasper, Tom en Wing. We hebben samen een team canvas ingevuld. Jasper was afwezig, dus zijn dingen hebben we niet kunnen invullen. 
 
