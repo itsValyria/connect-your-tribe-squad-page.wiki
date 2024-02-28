@@ -65,3 +65,37 @@ De site is nu te bekijken via [deze](https://connect-your-tribe-squad-page-tsoz.
 
 # 📅 28-02-2024 | Wrap-up 
 Vandaag hebben we overlegd met ons groepje, en we hebben de site van Tom gekozen om live te zetten. 
+
+# 📅 28-02-2024 | Detailpagina per persoon
+
+Ik heb vandaag een detailpagina aangemaakt per persoon, dit heb ik gedaan met de volgende code:
+
+```html
+            <h3 class="main__card--subtitle">About me</h3>
+            <a class="main__card--link" href="/person/<%= person.id %>">Click here!</a>
+```
+
+Op deze pagina komt hun foto, naam en biografie. Ook komt het gastenboek op deze pagina.
+
+# 📅 28-02-2024 | Gastenboek en posting
+
+Ik heb nu met behulp van Tom code toegevoegd om een formulier te maken wat als gastenboek dient. In dit formulier kan je een berichtje achterlaten voor iemand. Het is nog niet gekoppeld aan de API. Het formulier ziet er als volgst uit:
+
+```html
+		<form method="post" action="/person/<%= person.id %>">
+			<label>
+				Laat een berichtje achter!
+				<textarea required name="textbox"></textarea>
+			</label>
+			<button type="submit">Verstuur</button>
+		</form>
+
+		<section class="person__messages">
+			<h3>Berichtenbord</h3>
+			<ul>
+				<% messages.forEach(message => { %>
+					<li><%= message %></li> 
+				<% }) %>
+			</ul>
+		</section>
+```
