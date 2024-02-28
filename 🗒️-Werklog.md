@@ -83,19 +83,19 @@ Ik heb nu met behulp van Tom code toegevoegd om een formulier te maken wat als g
 
 ```html
 		<form method="post" action="/person/<%= person.id %>">
-			<label>
-				Laat een berichtje achter!
-				<textarea required name="textbox"></textarea>
-			</label>
-			<button type="submit">Verstuur</button>
+		    <label>
+		      Laat een berichtje achter!
+		      <textarea required name="textbox"></textarea>
+		    </label>
+		  <button type="submit">Verstuur</button>
 		</form>
 
 		<section class="person__messages">
-			<h3>Berichtenbord</h3>
-			<ul>
-				<% messages.forEach(message => { %>
-					<li><%= message %></li> 
-				<% }) %>
-			</ul>
+		  <h3>Berichtenbord</h3>
+		  <ul>
+		      <% messages.forEach(message => { %>
+		      <li><%= message %></li> 
+		    <% }) %>
+		  </ul>
 		</section>
 ```
