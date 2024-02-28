@@ -99,3 +99,9 @@ Ik heb nu met behulp van Tom code toegevoegd om een formulier te maken wat als g
 		  </ul>
 		</section>
 ```
+
+# 📅 28-02-2024 | Styling detail pagina
+
+Inmiddels heb ik de website helemaal af. Ik heb het niet voor elkaar kunnen krijgen om de data naar de API te spelen, maar dat is niet erg zei Koop. Dit is het eindresultaat.
+
+![image](https://github.com/itsValyria/connect-your-tribe-squad-page/assets/76444716/a5972861-1679-448a-9fe0-4e630aea416e)
