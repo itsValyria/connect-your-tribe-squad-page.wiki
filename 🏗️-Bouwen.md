@@ -1,4 +1,4 @@
-# 📅 13-02-2023 | Bouwen en filteren API
+# 📅 13-02-2024 | Bouwen en filteren API
 
 Inmiddels heb ik besloten om dezelfde flip cards voor iedereen te maken die ik ook voor mijn [visitekaartje](https://eefhaller.com/) heb gebruikt. Ik heb ook besloten om alleen mensen van mijn klas, dus mensen met squad ID ```3``` te laten zien op mijn squadpage. Dat heb ik gedaan door de volgende if statement toe te voegen:
 
@@ -24,7 +24,7 @@ Omdat sommige mensen een ongeldige avatar hadden, heb ik een ```onerror``` toege
             <h2 class="main__card--nickname"><%= person.nickname %></h2>
 ```
 
-# 📅 19-02-2023 | Eindresultaat V2
+# 📅 19-02-2024 | Eindresultaat V2
 
 Voor V2 heb ik gebruik gemaakt van de techniek herboven, enkel heb ik een border toegevoegd waardoor het lijkt op een polaroid.
 
