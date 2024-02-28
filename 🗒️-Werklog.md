@@ -35,3 +35,24 @@ Omdat sommige mensen een ongeldige avatar hadden, heb ik een ```onerror``` toege
             <h1 class="main__card--name"><%= person.name %> <%= person.prefix %> <%= person.surname %></h1>
             <h2 class="main__card--nickname"><%= person.nickname %></h2>
 ```
+
+# 📅 16-02-2023 | Kill your darlings (V2)
+
+Vandaag moesten we met zijn allen een design kiezen om deze allemaal na te maken. We hebben het design van Wing gekozen. 
+
+Onderstaand het nieuwe design. Dit moet ik de komende week dus gaan maken.
+
+<img width="1205" alt="image" src="https://github.com/itsValyria/connect-your-tribe-squad-page/assets/76444716/3bf1840b-87b3-4ebf-a738-1cf1ef491bdc">
+
+# 📅 19-02-2023 | Eindresultaat V2
+
+Dit is het eindresultaat van bouwen V2:
+<img width="1597" alt="image" src="https://github.com/itsValyria/connect-your-tribe-squad-page/assets/76444716/5cd0d325-b9fa-4c64-8c73-1b7cc0b9cd97">
+
+# 📅 26-02-2023 | Interaction/Chatbox Design
+
+Vandaag hebben we een opdracht gekregen om een interactie te maken met User Generated Content, in dit geval een soort form/chatbox. Dit is het plan wat we ervoor hebben gemaakt:
+
+![MicrosoftTeams-image (1)](https://github.com/itsValyria/connect-your-tribe-squad-page/assets/76444716/7f8dbeae-4b46-4454-b0d9-66b9e5759f3c)
+
+
