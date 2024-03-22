@@ -14,4 +14,4 @@
  
 ## 📝 Reflectie & Review
  
-> [❓ Leervragen](https://github.com/itsValyria/connect-your-tribe-squad-page/wiki/%E2%9D%93-Leervragen)
+> [🏕️ Kampvuursessie](https://github.com/itsValyria/connect-your-tribe-squad-page/wiki/%F0%9F%8F%95%EF%B8%8F-Kampvuursessie)
